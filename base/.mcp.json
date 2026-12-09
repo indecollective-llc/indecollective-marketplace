@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "indecollective": {
+      "type": "http",
+      "url": "https://aicoaches.indecollective.io/mcp"
+    }
+  }
+}

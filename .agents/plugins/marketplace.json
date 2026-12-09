@@ -1,0 +1,32 @@
+{
+  "name": "indecollective-marketplace",
+  "interface": {
+    "displayName": "IndeCollective"
+  },
+  "plugins": [
+    {
+      "name": "indecollective",
+      "source": {
+        "source": "local",
+        "path": "./base"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "indecollective-dev",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

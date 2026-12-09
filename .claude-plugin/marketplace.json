@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "indecollective-marketplace",
+  "version": "2.0.0",
+  "description": "Composed-channel marketplace for indecollective (Claude Code + Codex).",
+  "owner": {
+    "name": "IndeCollective maintainers",
+    "email": "travis@limbic.systems"
+  },
+  "plugins": [
+    {
+      "name": "indecollective",
+      "displayName": "indecollective",
+      "source": "./",
+      "strict": false,
+      "version": "2.0.0",
+      "description": "indecollective \u2014 stable channel.",
+      "category": "",
+      "keywords": [],
+      "commands": [
+        "./base/commands/"
+      ],
+      "skills": [
+        "./base/skills/"
+      ],
+      "mcpServers": {
+        "indecollective": {
+          "type": "http",
+          "url": "https://aicoaches.indecollective.io/mcp"
+        }
+      }
+    },
+    {
+      "name": "indecollective-dev",
+      "displayName": "indecollective (dev)",
+      "source": "./",
+      "strict": false,
+      "version": "2.0.0",
+      "description": "indecollective \u2014 preview channel.",
+      "category": "",
+      "keywords": [],
+      "commands": [
+        "./base/commands/",
+        "./experimental/commands/"
+      ],
+      "skills": [
+        "./base/skills/",
+        "./experimental/skills/"
+      ],
+      "mcpServers": {
+        "indecollective": {
+          "type": "http",
+          "url": "https://aicoaches.indecollective.io/mcp"
+        }
+      }
+    }
+  ]
+}
