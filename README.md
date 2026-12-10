@@ -39,7 +39,7 @@ codex plugin add indecollective@indecollective-marketplace
 codex plugin add indecollective-dev@indecollective-marketplace   # preview
 ```
 
-Skills appear as `indecollective:<skill>` (e.g. `indecollective:icp-coach`).
+Skills appear as `indecollective:<skill>` (e.g. `indecollective:ic-clients-problems-coach`).
 
 ### ChatGPT desktop app (Work mode / Codex)
 

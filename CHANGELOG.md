@@ -5,6 +5,15 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions are
 keyed to the marketplace version and its channel versions.
 
 ## [Unreleased]
+
+## [2.1.0] — 2026-12-09
+### Breaking
+- Every coach is renamed to start with `ic-`: `ic-clients-problems-coach`, `ic-productization-coach`, `ic-value-pricing-coach`, `ic-brand-coach`, `ic-pipeline-coach`, `ic-sales-coach`.
+### Added
+- IC - Mindset Coach (`ic-mindset-coach`) and IC - Coach Finder (`ic-coach-finder`).
+### Changed
+- Display names are now "IC - ..." for each coach and "IndeCollective Coach" for the plugin ("IndeCollective Coach (dev)" for the preview channel).
+- Marketplace and both channels bumped to 2.1.0.
 ### Changed
 - The repo now lives at `indecollective-llc/indecollective-marketplace`. Install lines in the README updated. No plugin component changed.
 

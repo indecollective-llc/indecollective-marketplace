@@ -1,6 +1,6 @@
 {
   "name": "indecollective-dev",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "indecollective \u2014 preview channel.",
   "author": {
     "name": "IndeCollective maintainers"
@@ -11,9 +11,9 @@
     "./experimental/skills/"
   ],
   "interface": {
-    "displayName": "indecollective (dev)",
+    "displayName": "IndeCollective Coach (dev)",
     "shortDescription": "IndeCollective program coaches \u2014 preview channel",
-    "longDescription": "Preview channel: every stable IndeCollective skill plus experimental ones still in testing.",
+    "longDescription": "Eight IndeCollective coaches for members building independent businesses: clients and problems, productization, value and pricing, brand, pipeline, sales, mindset, and a coach finder.",
     "developerName": "IndeCollective",
     "category": "Productivity",
     "capabilities": [
@@ -21,7 +21,7 @@
       "Write"
     ],
     "defaultPrompt": [
-      "Help me get clear on my ideal client and their painkiller problems."
+      "Which IndeCollective coach should I start with?"
     ]
   },
   "mcpServers": "./base/.mcp.json"

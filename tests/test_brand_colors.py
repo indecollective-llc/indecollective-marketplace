@@ -7,7 +7,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-COLORS = ROOT / "base/skills/pipeline-coach/scripts/brand_colors.py"
+COLORS = ROOT / "base/skills/ic-pipeline-coach/scripts/brand_colors.py"
 
 
 def run(script, *args):

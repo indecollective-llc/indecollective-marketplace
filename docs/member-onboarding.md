@@ -18,6 +18,12 @@ You need a current IndeCollective membership to use the coaches.
 3. Sign in with the email IndeCollective has on file, then type the six-digit code from your inbox.
 4. Work mode and Codex Cloud use that connection. Codex on this computer uses the connection on the plugin page and asks you to sign in one more time.
 
+## Start a coach
+
+- In Claude, type `/ic` and pick a coach from the list.
+- In ChatGPT, type `@IC` and pick a coach from the list.
+- Not sure which one? Start with the IC - Coach Finder.
+
 ## If something goes wrong
 
 - **No code after a minute?** You used a different email from the one IndeCollective has on file, or your membership has ended.

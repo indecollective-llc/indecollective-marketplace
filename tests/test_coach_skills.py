@@ -6,9 +6,12 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE, EXP = ROOT / 'base', ROOT / 'experimental'
-COACHES = {'icp-coach': 'ICP Coach', 'productization-coach': 'Productization Coach',
-           'value-pricing-coach': 'Value & Pricing Coach', 'brand-coach': 'Brand Coach',
-           'pipeline-coach': 'Pipeline Coach', 'sales-coach': 'Sales Coach'}
+COACHES = {'ic-clients-problems-coach': 'IC - Clients & Problems Coach',
+           'ic-productization-coach': 'IC - Productization Coach',
+           'ic-value-pricing-coach': 'IC - Value & Pricing Coach',
+           'ic-brand-coach': 'IC - Brand Coach', 'ic-pipeline-coach': 'IC - Pipeline Coach',
+           'ic-sales-coach': 'IC - Sales Coach', 'ic-mindset-coach': 'IC - Mindset Coach',
+           'ic-coach-finder': 'IC - Coach Finder'}
 STOP = ("I can't run this coach without the IndeCollective connector. Connect it and sign in "
         'with the email IndeCollective has on file. In ChatGPT, also select Refresh on the '
         'IndeCollective connection. Then ask me again.')
@@ -34,16 +37,33 @@ def test_coach_stub(coach, display):
     assert len(body.strip().splitlines()) <= 25
     assert '-thin' not in body
     assert yaml.safe_load((folder / 'agents/openai.yaml').read_text())['interface']['display_name'] == display
-    expected = {'SKILL.md', 'agents'} | ({'scripts'} if coach == 'pipeline-coach' else set())
+    expected = {'SKILL.md', 'agents'} | ({'scripts'} if coach == 'ic-pipeline-coach' else set())
     assert {p.name for p in folder.iterdir()} == expected
     assert {p.name for p in (folder / 'agents').iterdir()} == {'openai.yaml'}
+
+
+def test_only_the_eight_coaches():
+    assert {p.name for p in (BASE / 'skills').iterdir() if p.is_dir()} == set(COACHES)
+
+
+def test_display_name_and_version():
+    mkt = json.loads((ROOT / '.claude-plugin/marketplace.json').read_text())
+    assert mkt['version'] == '2.1.0'
+    stable = next(p for p in mkt['plugins'] if p['name'] == 'indecollective')
+    assert stable['displayName'] == 'IndeCollective Coach' and stable['version'] == '2.1.0'
+    assert json.loads((BASE / '.codex-plugin/plugin.json').read_text())['interface']['displayName'] == 'IndeCollective Coach'
+
+
+def test_onboarding_says_how_to_call_a_coach():
+    text = (ROOT / 'docs/member-onboarding.md').read_text()
+    assert '/ic' in text and '@IC' in text and 'Coach Finder' in text
 
 
 def test_no_materials_or_extra_scripts():
     dirs = [p for root in (BASE, EXP) for p in root.rglob('*') if p.is_dir()]
     assert not [p for p in dirs if p.name in {'references', 'assets'}]
     scripts = [p for p in dirs if p.name == 'scripts']
-    assert scripts == [BASE / 'skills/pipeline-coach/scripts']
+    assert scripts == [BASE / 'skills/ic-pipeline-coach/scripts']
     assert {p.name for p in scripts[0].iterdir()} == {'brand_colors.py'}
     assert not [p for p in (EXP / 'skills').iterdir() if p.is_dir()]
 

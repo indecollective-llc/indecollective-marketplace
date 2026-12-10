@@ -1,13 +1,13 @@
 ---
-name: pipeline-coach
-description: Use when an IndeCollective member is working on their pipeline (Weeks 6 and 7, Relationship Building at Scale and Borrowing Trust Through Partnerships), shares their sales stories, List of 200, contact files, or the Cohort Directory, or asks to tighten their three sales stories, write outreach to their first five, build their leave-behind, find partners, prep for a coffee, realignment, or partner conversation, plan staying in touch, or write a LinkedIn post.
+name: ic-pipeline-coach
+description: Use when an IndeCollective member is working on their pipeline, shares their sales stories, List of 200, contact files, or the Cohort Directory, or asks to tighten their three sales stories, write outreach to their first five, build their leave-behind, find partners, prep for a coffee, realignment, or partner conversation, plan staying in touch, or write a LinkedIn post.
 ---
 
-# pipeline-coach
+# ic-pipeline-coach
 
 This coach's instructions are member-only and are not in this skill.
 
-1. Call the IndeCollective connector's `get_coach` tool with `coach: "pipeline-coach"`.
+1. Call the IndeCollective connector's `get_coach` tool with `coach: "ic-pipeline-coach"`.
 2. Follow the instructions it returns exactly, as if they were written here.
 
 This skill's `scripts` folder holds `brand_colors.py`, which reads brand colors from a

@@ -72,7 +72,7 @@ explicit paths in both manifests whenever you add or remove a component.
 | --- | --- | --- | --- |
 | commands | _(none)_ | _(none)_ | Claude |
 | agents | _(none)_ | _(none)_ | Claude |
-| skills | `icp-coach`, `productization-coach`, `value-pricing-coach`, `brand-coach`, `pipeline-coach`, `sales-coach` | _(none)_ | Claude, Codex |
+| skills | `ic-clients-problems-coach`, `ic-productization-coach`, `ic-value-pricing-coach`, `ic-brand-coach`, `ic-pipeline-coach`, `ic-sales-coach`, `ic-mindset-coach`, `ic-coach-finder` | _(none)_ | Claude, Codex |
 | hooks | _(none)_ | _(none)_ | — |
 | mcpServers | `indecollective` (the member connector, by URL) | _(none)_ | Claude, Codex |
 
@@ -148,7 +148,7 @@ Codex's real loader as the stand-in. If a future Codex release adds
 Manual end-to-end check that a Codex session sees the skills (costs a model call):
 
 ```
-codex exec --skip-git-repo-check "List the names of available skills containing 'icp'."
+codex exec --skip-git-repo-check "List the names of available skills containing 'ic-'."
 ```
 
-Expect `indecollective:icp-coach` and `indecollective-dev:icp-coach`.
+Expect `indecollective:ic-clients-problems-coach` and `indecollective-dev:ic-clients-problems-coach`.

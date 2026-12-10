@@ -1,6 +1,6 @@
 {
   "name": "indecollective",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "indecollective \u2014 stable channel.",
   "author": {
     "name": "IndeCollective maintainers"
@@ -8,9 +8,9 @@
   "keywords": [],
   "skills": "./skills/",
   "interface": {
-    "displayName": "indecollective",
+    "displayName": "IndeCollective Coach",
     "shortDescription": "IndeCollective program coaches \u2014 stable channel",
-    "longDescription": "Coaching skills for IndeCollective members building independent businesses, starting with the Week 3 Ideal Client and Painkiller Problems coach.",
+    "longDescription": "Eight IndeCollective coaches for members building independent businesses: clients and problems, productization, value and pricing, brand, pipeline, sales, mindset, and a coach finder.",
     "developerName": "IndeCollective",
     "category": "Productivity",
     "capabilities": [
@@ -18,7 +18,7 @@
       "Write"
     ],
     "defaultPrompt": [
-      "Help me get clear on my ideal client and their painkiller problems."
+      "Which IndeCollective coach should I start with?"
     ]
   },
   "mcpServers": "./.mcp.json"

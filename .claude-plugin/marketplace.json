@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "indecollective-marketplace",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Composed-channel marketplace for indecollective (Claude Code + Codex).",
   "owner": {
     "name": "IndeCollective maintainers",
@@ -10,10 +10,10 @@
   "plugins": [
     {
       "name": "indecollective",
-      "displayName": "indecollective",
+      "displayName": "IndeCollective Coach",
       "source": "./",
       "strict": false,
-      "version": "2.0.0",
+      "version": "2.1.0",
       "description": "indecollective \u2014 stable channel.",
       "category": "",
       "keywords": [],
@@ -32,10 +32,10 @@
     },
     {
       "name": "indecollective-dev",
-      "displayName": "indecollective (dev)",
+      "displayName": "IndeCollective Coach (dev)",
       "source": "./",
       "strict": false,
-      "version": "2.0.0",
+      "version": "2.1.0",
       "description": "indecollective \u2014 preview channel.",
       "category": "",
       "keywords": [],
