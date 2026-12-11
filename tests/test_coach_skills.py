@@ -11,7 +11,8 @@ COACHES = {'ic-clients-problems-coach': 'IC - Clients & Problems Coach',
            'ic-value-pricing-coach': 'IC - Value & Pricing Coach',
            'ic-brand-coach': 'IC - Brand Coach', 'ic-pipeline-coach': 'IC - Pipeline Coach',
            'ic-sales-coach': 'IC - Sales Coach', 'ic-mindset-coach': 'IC - Mindset Coach',
-           'ic-coach-finder': 'IC - Coach Finder'}
+           'ic-coach-finder': 'IC - Coach Finder',
+           'ic-ai-employees-coach': 'IC - AI Employees Coach'}
 STOP = ("I can't run this coach without the IndeCollective connector. Connect it and sign in "
         'with the email IndeCollective has on file. In ChatGPT, also select Refresh on the '
         'IndeCollective connection. Then ask me again.')
@@ -42,16 +43,22 @@ def test_coach_stub(coach, display):
     assert {p.name for p in (folder / 'agents').iterdir()} == {'openai.yaml'}
 
 
-def test_only_the_eight_coaches():
+def test_only_the_nine_coaches():
     assert {p.name for p in (BASE / 'skills').iterdir() if p.is_dir()} == set(COACHES)
 
 
 def test_display_name_and_version():
     mkt = json.loads((ROOT / '.claude-plugin/marketplace.json').read_text())
-    assert mkt['version'] == '2.1.0'
+    assert mkt['version'] == '2.2.0'
     stable = next(p for p in mkt['plugins'] if p['name'] == 'indecollective')
-    assert stable['displayName'] == 'IndeCollective Coach' and stable['version'] == '2.1.0'
+    assert stable['displayName'] == 'IndeCollective Coach' and stable['version'] == '2.2.0'
     assert json.loads((BASE / '.codex-plugin/plugin.json').read_text())['interface']['displayName'] == 'IndeCollective Coach'
+
+
+def test_codex_descriptions_say_nine():
+    for path in (BASE / '.codex-plugin/plugin.json', ROOT / '.codex-plugin/plugin.json'):
+        long = json.loads(path.read_text())['interface']['longDescription']
+        assert long.startswith('Nine IndeCollective coaches') and 'AI employees' in long
 
 
 def test_onboarding_says_how_to_call_a_coach():

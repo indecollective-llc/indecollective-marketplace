@@ -72,7 +72,7 @@ explicit paths in both manifests whenever you add or remove a component.
 | --- | --- | --- | --- |
 | commands | _(none)_ | _(none)_ | Claude |
 | agents | _(none)_ | _(none)_ | Claude |
-| skills | `ic-clients-problems-coach`, `ic-productization-coach`, `ic-value-pricing-coach`, `ic-brand-coach`, `ic-pipeline-coach`, `ic-sales-coach`, `ic-mindset-coach`, `ic-coach-finder` | _(none)_ | Claude, Codex |
+| skills | `ic-clients-problems-coach`, `ic-productization-coach`, `ic-value-pricing-coach`, `ic-brand-coach`, `ic-pipeline-coach`, `ic-sales-coach`, `ic-mindset-coach`, `ic-ai-employees-coach`, `ic-coach-finder` | _(none)_ | Claude, Codex |
 | hooks | _(none)_ | _(none)_ | — |
 | mcpServers | `indecollective` (the member connector, by URL) | _(none)_ | Claude, Codex |
 

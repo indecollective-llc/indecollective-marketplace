@@ -6,6 +6,12 @@ keyed to the marketplace version and its channel versions.
 
 ## [Unreleased]
 
+## [2.2.0] — 2026-12-10
+### Added
+- IC - AI Employees Coach (`ic-ai-employees-coach`).
+### Changed
+- Marketplace and both channels bumped to 2.2.0.
+
 ## [2.1.0] — 2026-12-09
 ### Breaking
 - Every coach is renamed to start with `ic-`: `ic-clients-problems-coach`, `ic-productization-coach`, `ic-value-pricing-coach`, `ic-brand-coach`, `ic-pipeline-coach`, `ic-sales-coach`.

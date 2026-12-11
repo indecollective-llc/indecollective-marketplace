@@ -1,6 +1,6 @@
 {
   "name": "indecollective",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "indecollective \u2014 stable channel.",
   "author": {
     "name": "IndeCollective maintainers"
@@ -10,7 +10,7 @@
   "interface": {
     "displayName": "IndeCollective Coach",
     "shortDescription": "IndeCollective program coaches \u2014 stable channel",
-    "longDescription": "Eight IndeCollective coaches for members building independent businesses: clients and problems, productization, value and pricing, brand, pipeline, sales, mindset, and a coach finder.",
+    "longDescription": "Nine IndeCollective coaches for members building independent businesses: clients and problems, productization, value and pricing, brand, pipeline, sales, mindset, AI employees, and a coach finder.",
     "developerName": "IndeCollective",
     "category": "Productivity",
     "capabilities": [
