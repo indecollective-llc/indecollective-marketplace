@@ -6,6 +6,12 @@ keyed to the marketplace version and its channel versions.
 
 ## [Unreleased]
 
+## [2.3.0] — 2026-12-13
+### Added
+- IC - Co-founder Check-up (`ic-cofounder-checkup`).
+### Changed
+- Marketplace and both channels bumped to 2.3.0.
+
 ## [2.2.0] — 2026-12-10
 ### Added
 - IC - AI Employees Coach (`ic-ai-employees-coach`).
